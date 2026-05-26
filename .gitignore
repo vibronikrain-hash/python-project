@@ -1,0 +1,15 @@
+# Ignore python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Ignore python cache and debugger files
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# Ignore editor specific environments
+.vscode/
+.idea/
